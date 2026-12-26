@@ -10,7 +10,7 @@ The circuit is divided into three functional stages: ambient light control, LED 
 
 The circuit schematic is maintained in the project repository.
 
-![Circuit schematic](../images/security-light-schematic.png)
+![Circuit schematic](../images/SecurityLightSchematicLabelled.png)
 
 ## 3. Ambient Light Detection Stage
 
