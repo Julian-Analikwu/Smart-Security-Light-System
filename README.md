@@ -21,6 +21,7 @@ A transistor-based switching and timing circuit controls the lighting response w
 - LDR (Light Dependent Resistor)
 - HC-SR501 PIR Motion Sensor
 - BC547 NPN Transistor
+- BC557 PNP Transistor
 - LEDs
 - Resistors and capacitors
 - Supporting circuit components
