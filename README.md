@@ -40,7 +40,7 @@ Hardware prototyping and testing.
 
 ### Circuit Schematic
 
-![Completed Circuit](Images/FullPhysical%20Circuit_CloseUp.jpg)
+![Completed Circuit](Images/SecurityLightSchematicLabelled.png)
 
 
 ## Author
