@@ -36,5 +36,12 @@ A transistor-based switching and timing circuit controls the lighting response w
 ## Project Status
 Hardware prototyping and testing.
 
+## Project Gallery
+
+### Circuit Schematic
+
+![Completed Circuit](Images/FullPhysical%20Circuit_CloseUp.jpg)
+
+
 ## Author
-Designed, assembled, and tested as a practical electronics and embedded hardware learning project.
+Julian Analikwu
