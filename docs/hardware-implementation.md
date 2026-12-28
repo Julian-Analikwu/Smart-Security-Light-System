@@ -65,5 +65,8 @@ During hardware assembly and testing, the following considerations are important
 
 ## 7. Prototype Documentation
 
-Photographs of the physical prototype, sensor arrangement, and completed circuit will be added here to document the hardware implementation.
+### Physical Build
+
+![Physical Build](/Media/FullBreadboardCircuit.png)
+
 
