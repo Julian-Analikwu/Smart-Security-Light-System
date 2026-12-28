@@ -40,8 +40,17 @@ Hardware prototyping and testing.
 
 ### Circuit Schematic
 
-![Completed Circuit](Images/SecurityLightSchematicLabelled.png)
+![Completed Circuit](Media/SecurityLightSchematicLabelled.png)
 
+### Physical Build
+
+![Physical Circuit](Media/FullBreadboardCircuit.png)
+
+![Light Bright](Media/SecurityLightON.png)
+
+### Video Preview
+
+![Video Preview](Media/SmartSecurityLight_Git2.png)
 
 ## Author
 Julian Analikwu
