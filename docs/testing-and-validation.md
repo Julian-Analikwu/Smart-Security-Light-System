@@ -93,7 +93,7 @@ The PIR sensor's output hold time is considered when evaluating this behaviour.
 | Current Through LED with motion | 0A, I = V/R |
 | Current Through LED with no motion | 0A, I = V/R |
 
-## 6. Limitations and Further Improvements
+## 7. Limitations and Further Improvements
 
 Potential areas for further evaluation and improvement include:
 
@@ -102,6 +102,6 @@ Potential areas for further evaluation and improvement include:
 - Evaluating power consumption during normal operation and motion detection.
 - Improving circuit stability and reliability during extended operation.
 
-## 7. Validation Status
+## 8. Validation Status
 
 The system works and there is room for further developments.
