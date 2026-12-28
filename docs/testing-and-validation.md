@@ -60,12 +60,12 @@ Actual observations and measurements will be recorded here as testing progresses
 
 | Test | Observed Result | Status |
 |---|---|---|
-| Ambient-light detection | To be documented | Pending |
-| Daytime LED control | To be documented | Pending |
-| Reduced brightness | To be documented | Pending |
-| Motion-triggered brightness | To be documented | Pending |
-| Return to reduced brightness | To be documented | Pending |
-| Sensitivity adjustment | To be documented | Pending |
+| Ambient-light detection | Light comes On | Success |
+| Daytime LED control | Light Stays Off | Success |
+| Reduced brightness | Works when no movement | Success |
+| Motion-triggered brightness | Light goes bright | Success |
+| Return to reduced brightness | When no movement or out of PIR range | Success |
+| Sensitivity adjustment | Potentiometer controls sensitivity | Success |
 
 ## 6. Limitations and Further Improvements
 
@@ -73,10 +73,9 @@ Potential areas for further evaluation and improvement include:
 
 - Optimising the ambient-light activation threshold.
 - Evaluating PIR detection reliability and response time.
-- Measuring LED current under both brightness conditions.
 - Evaluating power consumption during normal operation and motion detection.
 - Improving circuit stability and reliability during extended operation.
 
 ## 7. Validation Status
 
-The system is undergoing functional testing to verify its intended operating behaviour. Final validation results will be updated as measurements and observations become available.
+The system works and there is room for further developments.
