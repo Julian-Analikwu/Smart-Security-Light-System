@@ -56,8 +56,6 @@ The PIR sensor's output hold time is considered when evaluating this behaviour.
 
 ## 5. Test Results
 
-Actual observations and measurements will be recorded here as testing progresses.
-
 | Test | Observed Result | Status |
 |---|---|---|
 | Ambient-light detection | Light comes On | Success |
@@ -66,6 +64,34 @@ Actual observations and measurements will be recorded here as testing progresses
 | Motion-triggered brightness | Light goes bright | Success |
 | Return to reduced brightness | When no movement or out of PIR range | Success |
 | Sensitivity adjustment | Potentiometer controls sensitivity | Success |
+
+## 6. Measurements
+
+### LED ON
+
+| Section | Voltage |
+|---|---|
+| Divider point/Transistor Q1 Base | 0.63V |
+| Transistor Q1 Collector | 0.13V |
+| Transistor Q3 Base | 0.71V |
+| LED | 2.84V |
+| LED 100Ω Resistor | 1.5V motion, 0.02V no motion |
+| LED 10kΩ Resistor | 0.2V motion, 2.36V no motion |
+| Current Through LED with motion | 15mA, I = V/R |
+| Current Through LED with no motion | 0.24mA, I = V/R |
+
+### LED OFF
+
+| Section | Voltage |
+|---|---|
+| Divider point/Transistor Q1 Base | 0.31V |
+| Transistor Q1 Collector | 4.95V |
+| Transistor Q3 Base | 0.0V |
+| LED | 0V |
+| LED 100Ω Resistor | 0V motion, 0.02V no motion |
+| LED 10kΩ Resistor | 0V motion, 2.36V no motion |
+| Current Through LED with motion | 0A, I = V/R |
+| Current Through LED with no motion | 0A, I = V/R |
 
 ## 6. Limitations and Further Improvements
 
